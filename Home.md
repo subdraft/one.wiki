@@ -6,7 +6,7 @@ While I was writing my last novel 3 things happened:
 
 This time I want to experiment with starting from scratch, without any preconceptions w/r/t plot or 'ideas', just following the process of writing a story via the notes I've put together and getting feedback/contributions from others. Feel free to just edit any of the files and send a pull request and I'll accept it, or add an issue for something that needs fixing, or get in touch if you want to chat =)
 
-I expect this to be a long-term project. All the actual writing (click Code at the top to see it) will always be free to read and distribute, under a creative commons license.
+I expect this to be a long-term project. Any actual writing (click Code at the top to see it) will always be free to read and distribute, under a creative commons license.
 
 
 
